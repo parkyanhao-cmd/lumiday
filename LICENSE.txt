@@ -1,0 +1,6 @@
+Lumiday Free Use License
+Copyright © 2026 Yanhao Piao
+
+Permission is granted to individuals and organizations to use Lumiday free of charge. Unmodified copies may be shared without charge provided this notice, developer attribution and original repository link are retained. Modification for private use is permitted. Distribution of modified versions or commercial resale requires prior written permission. Misrepresentation of authorship is prohibited.
+
+THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, TO THE EXTENT PERMITTED BY LAW.
